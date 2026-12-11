@@ -4,6 +4,7 @@ import com.example.minecoloniesmages.combat.MageCastingController;
 import com.example.minecoloniesmages.entity.ai.guard.MageCombatAI;
 import com.mojang.logging.LogUtils;
 
+import net.corruptdog.cdm.skill.weaponinnate.GuardParrySkill;
 import net.kenji.epic_colonies.client.events.EpicFightClientEvents;
 import net.kenji.epic_colonies.gameasset.EpicColoniesWeaponCategory;
 import net.kenji.epic_colonies.gameasset.behaviours.CombatBehaviourBase;
@@ -36,6 +37,7 @@ import org.jetbrains.annotations.NotNull;
 import org.slf4j.Logger;
 import yesman.epicfight.api.animation.LivingMotions;
 import yesman.epicfight.api.forgeevent.WeaponCapabilityPresetRegistryEvent;
+import yesman.epicfight.skill.guard.GuardSkill;
 import yesman.epicfight.world.capabilities.item.WeaponCategory;
 
 // The value here should match an entry in the META-INF/mods.toml file
