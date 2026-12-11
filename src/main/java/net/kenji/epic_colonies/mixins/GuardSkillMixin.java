@@ -1,5 +1,6 @@
 package net.kenji.epic_colonies.mixins;
 
+import com.hm.efn.skill.guard.EFNParryingSkill;
 import net.kenji.epic_colonies.gameasset.EpicColoniesWeaponCategory;
 import org.jline.utils.Log;
 import org.spongepowered.asm.mixin.Mixin;
@@ -23,4 +24,5 @@ public class GuardSkillMixin {
             }
         }
     }
+
 }

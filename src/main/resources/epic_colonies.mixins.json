@@ -7,6 +7,9 @@
   "plugin": "net.kenji.epic_colonies.CompatMixinPlugin",
 
   "mixins": [
+    "compat.efn.MixinEFNWeaponCapabilityPresets",
+    "compat.efn.EFNParryingSkillMixin",
+    "compat.wom.MixinWOMWeaponCapabilityPresets",
     "MixinAttackMoveAi",
     "MobPatchMixin",
     "AccessorTargetAi",
@@ -31,8 +34,6 @@
     "MixinBehaviorSeriesBuilder",
     "MixinBehaviorSeries",
     "MixinCombatBehaviors",
-    "MixinEFNWeaponCapabilityPresets",
-    "MixinWOMWeaponCapabilityPresets",
     "MixinCitizenItemUtils",
     "MixinAbstractEntityAIBasic",
     "MixinAbstractAISkeleton",

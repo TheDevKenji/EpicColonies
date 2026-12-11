@@ -1,6 +1,5 @@
 package net.kenji.epic_colonies;
 
-import net.kenji.epic_colonies.mixins.MixinEFNWeaponCapabilityPresets;
 import org.objectweb.asm.tree.ClassNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
 import org.spongepowered.asm.mixin.extensibility.IMixinInfo;
@@ -41,6 +40,9 @@ public class CompatMixinPlugin implements IMixinConfigPlugin {
         }
         if(!EpicColonies.isLoaded("efn")){
             if(mixinClassName.endsWith("MixinEFNWeaponCapabilityPresets")){
+                return false;
+            }
+            if(mixinClassName.endsWith("EFNParryingSkillMixin")){
                 return false;
             }
         }

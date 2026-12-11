@@ -1,8 +1,7 @@
-package net.kenji.epic_colonies.mixins;
+package net.kenji.epic_colonies.mixins.compat.wom;
 
 import net.kenji.epic_colonies.gameasset.EpicColoniesWeaponCategory;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.InteractionHand;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import org.spongepowered.asm.mixin.Mixin;
