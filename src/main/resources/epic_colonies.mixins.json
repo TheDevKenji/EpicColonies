@@ -34,7 +34,8 @@
     "MixinAbstractEntityAIBasic",
     "MixinAbstractAISkeleton",
     "MixinEntityAIInteractToggleAble",
-    "MixinLevelCitizenPlacement"
+    "MixinLevelCitizenPlacement",
+    "GuardSkillMixin"
   ],
   "client": [
     "RenderBipedCitizenMixin",

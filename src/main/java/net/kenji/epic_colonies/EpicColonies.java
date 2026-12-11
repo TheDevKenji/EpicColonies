@@ -11,6 +11,7 @@ import net.kenji.epic_colonies.events.ModEvents;
 import net.kenji.epic_colonies.gameasset.EpicColoniesAnimations;
 import net.kenji.epic_colonies.gameasset.EpicColoniesLivingMotions;
 import net.kenji.epic_colonies.gameasset.EpicColoniesWeaponCapabilityPresets;
+import net.kenji.epic_colonies.gameasset.behaviours.compat.wom.WomCombatBehaviours;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
@@ -101,10 +102,10 @@ public class EpicColonies {
         CompatMobCombatBehaviours.initEpicFightWeaponMotions();
 
         if(ModList.get().isLoaded("wom")){
-            //WomCombatBehaviours.init();
+            WomCombatBehaviours.init();
         }
         if(ModList.get().isLoaded("cdmoveset")){
-            //CdMovesetCombatBehaviours.init();
+            //CdMovesetCombatBehaviours.init(); // NOT YET ON 1.21.1 Neoforge
         }
         if( ModList.get().isLoaded("efn")) {
             EFNCombatBehaviours.init();

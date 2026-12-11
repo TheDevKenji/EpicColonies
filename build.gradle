@@ -168,7 +168,7 @@ dependencies {
     implementation "curse.maven:irons-spells-n-spellbooks-855414:8680204"
 
     implementation "curse.maven:minecolonies-mages-ironspells-integration-1506482:8441293"
-
+    implementation "curse.maven:weapons-of-miracles-epicfight-918614:8829395"
 
     implementation "curse.maven:fantasy-armor-1083998:7850813"
 
