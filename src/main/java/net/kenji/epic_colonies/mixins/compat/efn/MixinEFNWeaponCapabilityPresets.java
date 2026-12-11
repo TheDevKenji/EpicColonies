@@ -1,4 +1,4 @@
-package net.kenji.epic_colonies.mixins;
+package net.kenji.epic_colonies.mixins.compat.efn;
 
 import com.hm.efn.gameasset.EFNWeaponCapabilityPresets;
 import com.hm.efn.gameasset.EFNWeaponCategories;

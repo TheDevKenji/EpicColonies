@@ -36,11 +36,15 @@ public class CompatMixinPlugin implements IMixinConfigPlugin {
             if(mixinClassName.endsWith("MixinEFNWeaponCapabilityPresets")){
                 return false;
             }
+            if(mixinClassName.endsWith("EFNParryingSkillMixin")){
+                return false;
+            }
         }
         if(!EpicColonies.isLoaded("wom")){
             if(mixinClassName.endsWith("MixinWOMWeaponCapabilityPresets")){
                 return false;
             }
+
         }
         return true;
     }
